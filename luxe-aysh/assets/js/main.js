@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
       <div class="la-card-body">
         <h3 class="la-card-title">${product.name}</h3>
-        <p class="la-price">₹${product.price.toLocaleString("en-IN")}</p>
+        <p class="la-price">₹${product.price}</p>
         <p class="la-muted">${product.material} • Signature piece</p>
         <div class="la-card-footer">
           <a href="product.html?id=${product.id}" class="la-btn la-btn-outline">View product</a>

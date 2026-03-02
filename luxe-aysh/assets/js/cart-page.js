@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="la-cart-info">
               <div class="la-cart-title">${product.name}</div>
               <div class="la-cart-meta">${product.material}</div>
-              <div class="la-cart-meta">₹${product.price.toLocaleString("en-IN")} each</div>
+              <div class="la-cart-meta">₹${product.price} each</div>
               <div class="la-quantity-row" style="margin-top:0.35rem;">
                 <div class="la-quantity-controls" data-product-id="${product.id}">
                   <button class="la-quantity-btn" data-action="dec" type="button">−</button>
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="la-cart-actions">
               <button class="la-remove-btn" data-remove-id="${product.id}" type="button">Remove</button>
-              <div class="la-price">₹${(product.price * entry.quantity).toLocaleString("en-IN")}</div>
+              <div class="la-price">₹${product.price * entry.quantity}</div>
             </div>
           `;
           itemsContainer.appendChild(row);
@@ -56,19 +56,17 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <div class="la-summary-row">
           <span>Subtotal</span>
-          <span>₹${totals.subtotal.toLocaleString("en-IN")}</span>
+          <span>₹${totals.subtotal}</span>
         </div>
         <div class="la-summary-row">
           <span>Shipping</span>
           <span>${
-            totals.shipping === 0
-              ? "Complimentary"
-              : "₹" + totals.shipping.toLocaleString("en-IN")
+            totals.shipping === 0 ? "Complimentary" : "₹" + totals.shipping
           }</span>
         </div>
         <div class="la-summary-row la-summary-total">
           <span>Total</span>
-          <span>₹${totals.total.toLocaleString("en-IN")}</span>
+          <span>₹${totals.total}</span>
         </div>
         <button class="la-btn la-btn-primary" id="btn-checkout" style="margin-top:1.1rem;width:100%;">Checkout</button>
         <p class="la-muted" style="margin-top:0.7rem;font-size:0.8rem;">Checkout is simulated for this demo store. No real payment is processed.</p>

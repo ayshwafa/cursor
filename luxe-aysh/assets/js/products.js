@@ -5,11 +5,10 @@ window.LuxeProducts = [
   {
     id: "ring-aurora",
     name: "Aurora Halo Ring",
-    price: 89,
+    price: 599,
     category: "rings",
     material: "18k gold-plated",
-    image:
-      "https://images.pexels.com/photos/956250/pexels-photo-956250.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "assets/images/aurora-ring.jpg.png",
     description:
       "A delicate 18k gold-plated band with a halo of crystals that catch the light softly. Perfect for stacking or wearing alone.",
     featured: true,
@@ -17,11 +16,10 @@ window.LuxeProducts = [
   {
     id: "necklace-luna",
     name: "Luna Pendant Necklace",
-    price: 105,
+    price: 649,
     category: "necklaces",
     material: "18k gold-plated",
-    image:
-      "https://images.pexels.com/photos/1158438/pexels-photo-1158438.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "assets/images/Luna Pendant Necklace.jpg",
     description:
       "A slim 18k gold-plated chain holding a luminous round pendant. Designed to sit just above the collarbone for everyday elegance.",
     featured: true,
@@ -29,11 +27,10 @@ window.LuxeProducts = [
   {
     id: "bracelet-solstice",
     name: "Solstice Chain Bracelet",
-    price: 79,
+    price: 449,
     category: "bracelets",
     material: "18k gold-plated",
-    image:
-      "https://images.pexels.com/photos/1191535/pexels-photo-1191535.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "assets/images/Solstice Chain Bracelet.jpg",
     description:
       "An ultra-fine 18k gold-plated bracelet with softly rounded links. Subtle shimmer that layers beautifully with a watch or cuffs.",
     featured: true,
@@ -41,11 +38,10 @@ window.LuxeProducts = [
   {
     id: "earrings-elysian",
     name: "Elysian Drop Earrings",
-    price: 92,
+    price: 499,
     category: "earrings",
     material: "18k gold-plated",
-    image:
-      "https://images.pexels.com/photos/1191536/pexels-photo-1191536.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "assets/images/Elysian Drop Earrings.jpg",
     description:
       "Graceful 18k gold-plated drops with a softly faceted crystal centre. Light enough for all-day wear, statement enough for evening.",
     featured: true,
@@ -53,7 +49,7 @@ window.LuxeProducts = [
   {
     id: "ring-serenity",
     name: "Serenity Stacking Ring",
-    price: 65,
+    price: 399,
     category: "rings",
     material: "18k gold-plated",
     image:
@@ -65,7 +61,7 @@ window.LuxeProducts = [
   {
     id: "necklace-celeste",
     name: "Celeste Lariat Necklace",
-    price: 129,
+    price: 699,
     category: "necklaces",
     material: "18k gold-plated",
     image:
@@ -77,7 +73,7 @@ window.LuxeProducts = [
   {
     id: "bracelet-muse",
     name: "Muse Bangle Duo",
-    price: 118,
+    price: 549,
     category: "bracelets",
     material: "18k gold-plated",
     image:
@@ -89,7 +85,7 @@ window.LuxeProducts = [
   {
     id: "earrings-opaline",
     name: "Opaline Stud Set",
-    price: 74,
+    price: 429,
     category: "earrings",
     material: "18k gold-plated",
     image:

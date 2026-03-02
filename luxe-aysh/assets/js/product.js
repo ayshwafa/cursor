@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="la-product-info">
         <p class="la-eyebrow">${product.material}</p>
         <h1>${product.name}</h1>
-        <p class="la-product-price">₹${product.price.toLocaleString("en-IN")}</p>
+        <p class="la-product-price">₹${product.price}</p>
         <p class="la-product-description">${product.description}</p>
 
         <div class="la-quantity-row">
